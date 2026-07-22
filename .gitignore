@@ -1,0 +1,4 @@
+.DS_Store
+node_modules/
+store-assets/screenshot*
+store-assets/promo*
